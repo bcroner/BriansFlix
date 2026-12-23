@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BriansFlix</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%232a3bd0'/%3E%3Cpath d='M7 25V9h18v16l-9-6z' fill='%23f7b538'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="#/">BriansFlix</a>
+  <label class="viewer">Watching as <select id="viewer" aria-label="Who is watching"></select></label>
+</header>
+<main id="main"></main>
+<dialog id="sheet"></dialog>
+<div id="stage" hidden></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>
